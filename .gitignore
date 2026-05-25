@@ -1,0 +1,10 @@
+/bin/
+/dist/
+*.exe
+*.test
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+vendor/
